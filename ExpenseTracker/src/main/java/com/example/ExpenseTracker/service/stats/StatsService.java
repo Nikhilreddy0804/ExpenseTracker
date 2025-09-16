@@ -1,0 +1,13 @@
+package com.example.ExpenseTracker.service.stats;
+
+import com.example.ExpenseTracker.dto.GraphDTO;
+import com.example.ExpenseTracker.dto.StatsDTO;
+
+public interface StatsService {
+
+    GraphDTO getChartData();
+    StatsDTO getStats();
+    
+
+
+}
